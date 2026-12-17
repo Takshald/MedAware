@@ -1,0 +1,41 @@
+
+# Laravel
+.env
+.env.*
+!.env.example
+/vendor/
+/storage/*.key
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+
+# Node and Vite
+/node_modules/
+/public/build/
+/public/hot
+npm-debug.log*
+
+# Python AI backend
+/ai-backend/venv/
+/ai-backend/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# AI backend environment
+/ai-backend/.env
+/ai-backend/.env.*
+!ai-backend/.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Windows and temporary files
+Thumbs.db
+.DS_Store
+*.log
+*.tmp
+*.bak

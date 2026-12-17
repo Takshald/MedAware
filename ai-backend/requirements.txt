@@ -1,0 +1,11 @@
+fastapi==0.138.0
+uvicorn==0.49.0
+pydantic==2.13.4
+python-multipart==0.0.6
+spacy==3.8.13
+numpy==2.5.0
+opencv-python==4.8.1.78
+Pillow==10.1.0
+requests==2.34.2
+python-dotenv==1.0.0
+typing-extensions==4.15.0
